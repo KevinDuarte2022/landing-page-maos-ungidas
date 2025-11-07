@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confeitaria Mãos Ungidas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .logo-font {
+      font-family: 'Pacifico', cursive;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-pink-50 to-blue-50 text-gray-700">
+  <!-- Hero Section -->
+  <header class="text-center py-16 bg-pink-100">
+    <h1 class="text-5xl logo-font text-pink-600">Confeitaria Mãos Ungidas Cake</h1>
+    <p class="mt-4 text-lg">Doces feitos com amor e bênção 💖</p>
+    <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20bolos%20e%20doces!"
+      target="_blank"
+      class="mt-6 inline-block bg-pink-500 text-white px-6 py-3 rounded-full shadow-lg hover:bg-pink-600 transition">Fale
+      Conosco no WhatsApp</a>
+  </header>
+
+  <!-- Apresentação -->
+  <section class="max-w-5xl mx-auto py-16 px-6 grid md:grid-cols-2 gap-8 items-center">
+    <img src="foto-alesandra.PNG" alt="Foto da Dona" class="rounded-2xl shadow-lg w-full object-cover">
+    <div>
+      <h2 class="text-3xl text-blue-600 font-semibold mb-4">Sobre a Chef</h2>
+      <p class="text-lg">Olá! Sou Alesandra, <strong>Dona da Confeitaria Mãos Ungidas Cake</strong>, apaixonada por
+        transformar ingredientes simples em momentos inesquecíveis. Cada bolo é preparado com carinho e dedicação para
+        adoçar o seu dia!</p>
+
+
+    </div>
+  </section>
+
+  <!-- Galeria de Bolos -->
+
+  <section class="bg-blue-100 py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl text-pink-600 font-semibold mb-8">Alguns de nossos Bolos</h2>
+
+      <div class="grid md:grid-cols-4 gap-6">
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo1.jpg" alt="Bolo de 10 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo1.jpg', 'Bolo Pequeno')">
+
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Bolo Pequeno</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🍰 10 fatias | 📏 Aro 12 cm </li>
+              <li>⬆️ 15 cm de altura</li>
+              <li>🎁 Incluso: Topo Impresso</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$100,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20encomendar%20o%20bolo%20P%20de%2010%20fatias!"
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo2.jpg" alt="Bolo de 15 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo2.jpg', 'Bolo Padrão')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Bolo Padrão</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🍰 15 fatias | 📏 Aro 16 cm</li>
+              <li>⬆️ 15 cm de altura</li>
+              <li>🎁 Incluso: Topo Impresso</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$140,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20encomendar%20o%20bolo%20padrão%20de%2015%20fatias!"
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo3.jpg" alt="Bolo de 25 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo3.jpg', 'Bolo Médio')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Bolo Médio</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🍰 25 fatias | 📏 Aro 20 cm</li>
+              <li>⬆️ 15 cm de altura</li>
+              <li>🎁 Incluso: Topo Impresso</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$165,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20encomendar%20o%20bolo%20médio%20de%2025%20fatias!"
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo4.jpg" alt="Bolo de 40 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo4.jpg', 'Bolo Grande')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Bolo Grande</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🍰 40 fatias | 📏 Aro 25 cm</li>
+              <li>⬆️ 15 cm de altura</li>
+              <li>🎁 Incluso: Topo Impresso</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$230,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20encomendar%20o%20bolo%20grande%20de%2040%20fatias!"
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo5.jpg" alt="Bolo de 55 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo5.jpg', 'Bolo GG Gigante')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Bolo GG Gigante</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🍰 55 fatias |📏 Aro 28 cm</li>
+              <li>⬆️ 15 cm de altura</li>
+              <li>🎁 Incluso: Topo Impresso</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$260,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20encomendar%20o%20bolo%20gigante%20de%2055%20fatias!"
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo6.jpg" alt="Bolo de 55 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo6.jpg', 'Bolo de 2 andares (P)')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Bolo de 2 andares (P)</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🍰 35 fatias</li>
+              <li>📏Tamaho P</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$280,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20encomendar%20o%20Bolo%20de%202%20andares%20(P)"
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo7.jpg" alt="Bolo de 55 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo7.jpg', 'Bolo de 2 andares (M)')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Bolo de 2 andares (M)</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🍰 50 fatias</li>
+              <li>📏Tamaho M</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$350,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20encomendar%20o%20Bolo%20de%202%20andares%20(M)."
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo8.jpg" alt="Bolo de 55 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo8.jpg', 'Bolo de 2 andares (G)')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Bolo de 2 andares (G)</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🍰 70 fatias</li>
+              <li>📏Tamaho G</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$400,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20encomendar%20o%20Bolo%20de%202%20andares%20(G)."
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="docinhos9.jpg" alt="Bolo de 55 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('docinhos9.jpg', 'Doces tradicionais')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Doces tradicionais</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>📏 Consultar Tamanho desejado</li>
+              <li>➡️ Cento apartir de:</li>
+
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$90,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20informações%20sobre%20os%20Doces%20tradicionais."
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="cupcake10.jpg" alt="Bolo de 55 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('cupcake10.jpg', 'Cupcakes personalizados')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Cupcakes personalizados</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🦸🏻 Cupcakes personalizados</li>
+              <br>
+              <div class="flex justify-between items-center">
+                <p class="text-xl font-extrabold text-blue-600">R$5,00</p>
+                <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20um%20orçamento%20para%20Cupcakes%20personalizados."
+                  target="_blank"
+                  class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                  Encomendar
+                </a>
+              </div>
+          </div>
+        </div>
+
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="bolo11.jpg" alt="Bolo de 55 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('bolo11.jpg', 'Mini naked decorativos')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Mini naked decorativos</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🎨 Alteração de valores de acordo com a decoração</li>
+              <li>➡️ A partir de:</li>
+
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$10,00</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20informações%20sobre%20os%20Mini%20naked%20decorativos."
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+          <img src="pirulito12.jpg" alt="Bolo de 55 Fatias" class="w-full aspect-[4/3] object-cover"
+            onclick="openModal('pirulito12.jpg', 'Mini naked decorativos')">
+          <div class="p-4 text-left">
+            <h3 class="text-xl font-bold text-pink-600 mb-2">Pirulitos de chocolate</h3>
+            <ul class="text-sm space-y-1 text-gray-700 mb-4">
+              <li>🏷️ Adesivado</li>
+              <li>1️⃣ Unidade:</li>
+            </ul>
+            <div class="flex justify-between items-center">
+              <p class="text-xl font-extrabold text-blue-600">R$3,50</p>
+              <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20informações%2Forçamento%20de%20Pirulitos%20de%20chocolate."
+                target="_blank"
+                class="bg-green-500 text-white px-4 py-2 text-sm rounded-full shadow-md hover:bg-green-600 transition">
+                Encomendar
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="imageModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 hidden"
+    onclick="closeModal()">
+
+    <button onclick="closeModal(event)" class="absolute top-4 right-4 text-white text-4xl font-light z-50">
+      &times;
+    </button>
+
+    <div class="max-w-4xl mx-auto w-full p-4" onclick="event.stopPropagation()">
+      <img id="modalImage" src="" alt="Imagem Ampliada"
+        class="w-full max-h-[90vh] object-contain rounded-lg shadow-2xl">
+      <p id="modalCaption" class="text-white text-center mt-3 text-lg font-semibold"></p>
+    </div>
+  </div>
+
+
+  <script>
+    // Obtém o elemento modal e os elementos internos
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+
+    /**
+     * Abre o modal com a imagem e a legenda específicas.
+     * @param {string} src - O caminho da imagem.
+     * @param {string} caption - O texto da legenda (alt do bolo).
+     */
+    function openModal(src, caption) {
+      // Define a fonte e o texto da legenda
+      modalImage.src = src;
+      modalCaption.textContent = caption;
+
+      // Remove 'hidden' para mostrar o modal
+      modal.classList.remove('hidden');
+
+      // Impede o scroll na página principal
+      document.body.style.overflow = 'hidden';
+    }
+
+    /**
+     * Fecha o modal.
+     */
+    function closeModal(event) {
+      // Previne que o clique dentro do conteúdo feche o modal acidentalmente
+      if (event) {
+        event.stopPropagation();
+      }
+
+      // Adiciona 'hidden' para esconder o modal
+      modal.classList.add('hidden');
+
+      // Restaura o scroll na página principal
+      document.body.style.overflow = 'auto';
+    }
+
+    // Fecha o modal ao pressionar a tecla ESC
+    document.addEventListener('keydown', function (event) {
+      if (event.key === "Escape" && !modal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+
+  </script>
+
+  <section class="max-w-5xl mx-auto py-16 px-6 text-center">
+    <h2 class="text-3xl text-blue-600 font-extrabold mb-8">Escolha dois sabores de recheio para seu bolo</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="bg-white rounded-2xl shadow-xl p-6 border-t-4 border-pink-500">
+        <h3 class="text-xl font-bold text-pink-600 mb-3">Recheios Disponíveis</h3>
+        <ul class="text-left text-gray-700 space-y-2 list-disc list-inside">
+          <li>Brigadeiro de Chocolate</li>
+          <li>Brigadeiro de Ninho</li>
+          <li>Prestígio</li>
+          <li>Creme de Ninho</li>
+          <li>Ninho com Crocante de Amendoim</li>
+          <li>Brigadeiro de Maracujá</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-xl p-6 border-t-4 border-pink-500">
+        <h3 class="text-xl font-bold text-pink-600 mb-3">Recheios Disponíveis</h3>
+        <ul class="text-left text-gray-700 space-y-2 list-disc list-inside">
+          <li>Chocolate com Oreo</li>
+          <li>Ninho com Castanha</li>
+          <li>Chocolate com Crocante de Amendoim</li>
+          <li>Doce de Leite</li>
+          <li>Doce de Leite com Coco</li>
+        </ul>
+        <ul class="text-left text-gray-700 space-y-2 list-disc list-inside invisible">
+          <li>.</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-xl p-6 border-t-4 border-pink-500 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xl font-bold text-pink-600 mb-4">Pronto para Encomendar?</h3>
+          <p class="text-gray-700 text-sm mb-4">Lembre-se: Você pode escolher <strong>dois recheios</strong> para o seu
+            bolo!</p>
+        </div>
+
+        <a href="https://wa.me/558594232013?text=Olá%2C%20já%20escolhi%20os%20recheios%20do%20meu%20bolo%2C%20gostaria%20de%20encomendar!"
+          target="_blank"
+          class="mt-4 inline-block bg-pink-500 text-white px-6 py-3 rounded-full shadow-lg hover:bg-pink-600 transition text-center font-semibold">
+          Finalizar Pedido no WhatsApp
+        </a>
+
+        <p class="text-xs text-gray-500 mt-3">Ou mande uma mensagem se tiver dúvidas sobre as opções!</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-6 py-16 mb-12">
+
+    <div class="bg-pink-100 rounded-3xl shadow-xl p-8 lg:p-16">
+
+      <div class="flex flex-col md:grid md:grid-cols-2 gap-12 items-center">
+
+        <div class="md:order-last flex justify-center md:justify-end w-full">
+          <img src="logo-maos-ungidas-cake.jpeg" alt="Logo Confeitaria Mãos Ungidas"
+            class="rounded-2xl shadow-2xl max-w-xs w-full object-contain">
+        </div>
+
+        <div class="text-left md:order-first">
+          <h2 class="text-3xl text-blue-600 font-extrabold mb-10">O diferencial de Mãos Ungidas Cake</h2>
+
+          <div class="space-y-8">
+
+            <div>
+              <h3 class="text-xl font-bold text-pink-600 mb-2">Sabor Incomparável</h3>
+              <p class="text-gray-700">Nosso maior diferencial é o <b>sabor espetacular</b> que conquista a todos.
+                Utilizamos ingredientes de altíssima qualidade e receitas aprimoradas para que cada pedaço seja uma
+                verdadeira celebração ao paladar. Você vai se surpreender!</p>
+            </div>
+
+            <div>
+              <h3 class="text-xl font-bold text-pink-600 mb-2">Feito com Propósito</h3>
+              <p class="text-gray-700">Cada doce é preparado por nós com <b>amor, dedicação e oração</b>. Nossas "Mãos
+                Ungidas" têm o propósito de levar não apenas um sabor delicioso, mas também a <b>benção</b> e a alegria
+                para cada evento e cada vida.</p>
+            </div>
+
+            <div>
+              <h3 class="text-xl font-bold text-pink-600 mb-2">Compromisso e Confiança</h3>
+              <p class="text-gray-700">Garantimos a <b>confiabilidade nas datas</b> de retirada para que sua celebração
+                seja perfeita, sem preocupações. Estamos do seu lado.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-pink-100 py-16">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-3xl text-blue-600 font-semibold mb-8">O que dizem nossos clientes</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 shadow-md">
+          <p class="italic mb-4">“Alesandra muito obrigada pelo seu excelente trabalho. Nós amamos tudo, no ponto
+            certo, não estava enjoativo.
+            E os docinhos também muito bons.
+            Ganhou uma cliente.”</p>
+          <h4 class="font-semibold text-pink-500">— Giulia Maria</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-md">
+          <p class="italic mb-4">Mulher do céu que bolo gostoso... Alê eu ameiiiii de verdade, minha família pediu
+            seu contato. Para próximos eventos, terá que ser o seu.”</p>
+          <h4 class="font-semibold text-pink-500">— Lohana Freitas</h4>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-md">
+          <p class="italic mb-4">“Amiga passando p dar o feedback do seu bolo.
+            Muito obrigada mais uma vez, você sabe que o bolo perfeito é o seu. A gente não abre mão aqui dessa
+            escolha. Obrigada por sempre estar disponível para atender.”</p>
+          <h4 class="font-semibold text-pink-500">— Michelle Barros</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+<footer class="bg-blue-200 py-10 text-center">
+    <h3 class="text-2xl font-semibold text-pink-600 mb-4">Faça seu pedido!</h3>
+    <p>Estamos localizados em Maracanaú CE 📍</p>
+    <p class="mb-4">Entre em contato e encomende seu bolo dos sonhos 🍰</p>
+    <a href="https://wa.me/558594232013?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20bolos%20e%20doces!"
+      target="_blank"
+      class="inline-block bg-green-500 text-white px-6 py-3 rounded-full shadow-lg hover:bg-green-600 transition">
+      Chamar no WhatsApp
+    </a>
+    
+    <div class="mt-4 pt-2"> <p class="text-sm text-gray-700 mb-2">
+            🚀 Quer ter uma Landing Page profissional como esta?
+        
+        <a href="https://wa.me/5585985911220?text=Olá%20Kevin%2C%20vi%20seu%20contato%20no%20footer%20de%20uma%20Landing%20Page%20e%20gostaria%20de%20fazer%20um%20orçamento%20para%20a%20minha%21"
+           target="_blank"
+           class="text-pink-600 hover:text-pink-800 font-bold transition duration-300 ease-in-out underline">
+            Fale comigo no WhatsApp!
+        </a>
+        </p>
+    </div>
+
+    <p class="mt-6 text-sm text-gray-600">© 2025 Confeitaria Mãos Ungidas Cake - Todos os direitos reservados</p>
+</footer>
+</body>
+
+</html>
